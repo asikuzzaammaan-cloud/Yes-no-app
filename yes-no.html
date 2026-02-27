@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Yes or No</title>
+  <style>
+    body {
+      text-align: center;
+      margin-top: 80px;
+      font-family: Arial;
+    }
+    #yes {
+      font-size: 20px;
+      padding: 15px 30px;
+      background: green;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    #no {
+      font-size: 16px;
+      padding: 10px 20px;
+      background: red;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Do you agree?</h2>
+
+<button id="yes">YES</button>
+<button id="no">NO</button>
+
+<script>
+let size = 20;
+
+document.getElementById("no").onclick = () => {
+  size += 5;
+  document.getElementById("yes").style.fontSize = size + "px";
+};
+
+document.getElementById("yes").onclick = () => {
+  const boys = ["😀", "😆", "🥳", "🤩"];
+  document.body.innerHTML = `
+    <h1 style="color:green;">${boys[Math.floor(Math.random()*boys.length)]}</h1>
+    <h2>HOORAH!</h2>
+  `;
+};
+</script>
+
+</body>
+</html>
